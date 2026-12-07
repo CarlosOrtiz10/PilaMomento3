@@ -1,0 +1,17 @@
+test_origen_inexistente_muestra_error_de_argumento (test_dfs.TestCLI.test_origen_inexistente_muestra_error_de_argumento) ... ok
+test_ciclo_no_produce_bucle_infinito (test_dfs.TestDFS.test_ciclo_no_produce_bucle_infinito) ... ok
+test_componente_desconectado (test_dfs.TestDFS.test_componente_desconectado) ... ok
+test_lifo_y_pila_vacia_al_terminar (test_dfs.TestDFS.test_lifo_y_pila_vacia_al_terminar) ... ok
+test_orden_independiente_del_orden_de_entrada (test_dfs.TestDFS.test_orden_independiente_del_orden_de_entrada) ... ok
+test_origen_inexistente (test_dfs.TestDFS.test_origen_inexistente) ... ok
+test_retroceso_a_nodo_de_id_vacio (test_dfs.TestDFS.test_retroceso_a_nodo_de_id_vacio) ... ok
+test_retrocesos_concretos (test_dfs.TestDFS.test_retrocesos_concretos) ... ok
+test_todos_los_nodos_visitados_una_vez (test_dfs.TestDFS.test_todos_los_nodos_visitados_una_vez) ... ok
+test_topologia_nodos_y_enlaces (test_dfs.TestDFS.test_topologia_nodos_y_enlaces) ... ok
+test_vecino_inexistente (test_dfs.TestDFS.test_vecino_inexistente) ... ok
+test_visitas_esperadas (test_dfs.TestDFS.test_visitas_esperadas) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.603s
+
+OK
