@@ -1,0 +1,27 @@
+=== PILAMOMENTO3 / RECORRIDO DFS CON PILA EXPLICITA ===
+Escenario: campus simulado | nodos: 8 | enlaces: 8
+Origen: R (Router central) | vecinos en orden alfabetico
+Pila visible de BASE -> CIMA; la cima es el ultimo elemento.
+----------------------------------------------------------------------------------------------
+PASO  ACCION   NODO  PILA DESPUES DEL PASO          DETALLE
+----------------------------------------------------------------------------------------------
+1     ENTRAR   R     R                              Nodo de inicio
+2     ENTRAR   A     R > A                          Desde R
+3     ENTRAR   C     R > A > C                      Desde A
+4     ENTRAR   E     R > A > C > E                  Desde C
+5     ENTRAR   D     R > A > C > E > D              Desde E
+6     SALIR    D     R > A > C > E                  Retrocede a E
+7     SALIR    E     R > A > C                      Retrocede a C
+8     SALIR    C     R > A                          Retrocede a A
+9     SALIR    A     R                              Retrocede a R
+10    ENTRAR   B     R > B                          Desde R
+11    ENTRAR   F     R > B > F                      Desde B
+12    ENTRAR   G     R > B > F > G                  Desde F
+13    SALIR    G     R > B > F                      Retrocede a F
+14    SALIR    F     R > B                          Retrocede a B
+15    SALIR    B     R                              Retrocede a R
+16    SALIR    R     (vacia)                        Recorrido finalizado
+----------------------------------------------------------------------------------------------
+SECUENCIA DE VISITAS: R -> A -> C -> E -> D -> B -> F -> G
+ENLACES DEL ARBOL DFS: R-A, A-C, C-E, E-D, R-B, B-F, F-G
+RESULTADO: 8 nodos alcanzados, 16 eventos, pila vacia al finalizar.
