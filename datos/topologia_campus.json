@@ -1,0 +1,17 @@
+{
+  "escenario": "Red de servicios de un campus universitario simulado",
+  "nodos": {
+    "R": "Router central",
+    "A": "Switch académico",
+    "B": "Switch administrativo",
+    "C": "Laboratorio de sistemas",
+    "D": "Acceso Wi-Fi",
+    "E": "Servidor de licencias",
+    "F": "Mesa de soporte TIC",
+    "G": "Servidor de respaldo"
+  },
+  "enlaces": [
+    ["R", "A"], ["R", "B"], ["A", "C"], ["A", "D"],
+    ["C", "E"], ["D", "E"], ["B", "F"], ["F", "G"]
+  ]
+}
